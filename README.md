@@ -7,7 +7,7 @@
 （Claude Code 45 篇 + Hermes Agent 17 篇）为参照，把散落在两套产品里的机制，
 重组为「九个部件」的架构视角，并用一个**零依赖的 Python 极简实现**逐层验证。
 
-- 📚 **读**：`docs/` 10 篇分层专题 + `docs/appendix/` 18 册章节精读笔记（约 60 章）
+- 📚 **读**：`docs/` 27 篇分层专题 + `docs/appendix/` 18 册章节精读笔记（约 60 章）
 - 🛠 **跑**：`mini_harness/` 循环 / 工具 / 权限 / 上下文 / 记忆 / 技能 / 子代理 / 轨迹
 - ✅ **验**：`labs/` 7 个实验 + 一键验收，**不联网、不需要 API Key**
 
@@ -88,12 +88,12 @@ python -m mini_harness run "给 README 加一节快速开始" \
 ├── observability/               # OTLP 追踪（Python，零依赖）
 ├── spike/                       # S0 验证件（DSH worker：HTTP ↔ SDK 适配）
 ├── labs/                        # 10 个机制实验 + verify.py
-├── docs/                        # 12 篇分层专题
+├── docs/                        # 27 篇分层专题
 │   └── appendix/                # 18 册章节精读（对应站点 62 篇）
 └── skills/                      # 两个示例 Skill（渐进披露的素材）
 ```
 
-## 读什么：二十四个分层文档
+## 读什么：二十七个分层文档
 
 | 文档 | 主题 | 一句话 |
 | --- | --- | --- |
@@ -122,6 +122,9 @@ python -m mini_harness run "给 README 加一节快速开始" \
 | [22](docs/22-ci.md) | CI/CD | 三个 job、GHCR 发布、公开仓库额度、覆盖率与盲区 |
 | [23](docs/23-s2-full.md) | S2 正式项 | JWT、租户配额、双人审批与 SLA 升级 |
 | [24](docs/24-s3-artifacts.md) | 对象存储 | S3 SigV4、预签名下载、存储抽象 |
+| [25](docs/25-enterprise-blueprint.md) | 企业蓝图 | 企业架构师视角：DSH 边界、参考架构、部署运维与 Go/No-Go |
+| [26](docs/26-enterprise-agent-platform-architecture.md) | 平台架构 | 最终推荐方案：1+1+N、控制面/运行时/安全/部署/路线图 |
+| [27](docs/27-lighthouse-to-platform-plan.md) | 渐进实施 | 灯塔流程、四条共享护栏、产品化阈值、里程碑与架构交付物 |
 
 ## 章节 → 笔记 映射
 
